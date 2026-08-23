@@ -20,3 +20,37 @@
 .mail>i{font-style:normal;width:50px;height:50px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-size:22px}.mail span{display:flex;align-items:center;gap:10px}.mail span i{width:auto;height:auto;background:none;font-size:21px;color:#20a957}.social a{display:flex;align-items:center;gap:7px}.social-icon>.fi-brands-linkedin{font-size:20px}.icon-link i,.work-copy a i{font-size:12px}.circle-link i{font-size:22px}.whatsapp-float b i{font-size:23px;color:#20a957;line-height:1}footer p a{color:#777}
 @media(max-width:620px){.mail>i{width:42px;height:42px}.mail span i{width:auto;height:auto}.social a:nth-child(2){display:flex}}
 :root{--font-sans:Inter,"Segoe UI",Arial,sans-serif;--font-mono:"Cascadia Code","SFMono-Regular",Consolas,monospace}
+
+/* Mobile navigation and developer profile fixes */
+@media(max-width:900px){
+  .nav{height:auto;min-height:92px;padding-block:18px;display:grid;grid-template-columns:1fr auto;gap:16px 20px}
+  .nav nav{display:flex;grid-column:1/-1;grid-row:2;justify-content:center;gap:clamp(20px,8vw,54px);width:100%;padding-top:15px;border-top:1px solid #ffffff14}
+  .nav nav a{font-size:10px;letter-spacing:1px;padding:5px 0}
+  .nav-cta{grid-column:2;grid-row:1}
+  .hero-content{padding-top:50px}
+  .portrait{height:auto;min-height:470px;padding:44px 28px}
+  .profile-code{width:min(100%,520px);height:auto;min-height:350px;padding:38px}
+  .profile-code h3{font-size:clamp(52px,11vw,78px);line-height:.84;margin:54px 0 45px;overflow-wrap:normal}
+}
+
+@media(max-width:620px){
+  .nav{min-height:116px;padding-block:14px;gap:12px}
+  .nav nav{gap:0;justify-content:space-between;padding-top:12px}
+  .nav nav a{font-size:9px;letter-spacing:.65px;min-height:32px;display:flex;align-items:center}
+  .nav-cta{padding:9px 11px;font-size:0;display:flex;align-items:center;gap:0}
+  .nav-cta img{width:20px;height:20px}
+  .nav-cta i{display:none}
+  .hero-content{padding-top:42px}
+  .portrait{min-height:390px;height:auto;padding:28px 16px 52px}
+  .profile-code{width:100%;min-height:300px;height:auto;padding:26px 22px}
+  .profile-code h3{font-size:clamp(43px,14vw,58px);line-height:.86;letter-spacing:-4px;margin:43px 0 34px}
+  .profile-code>div{gap:6px}
+  .profile-code>div span{font-size:6px;padding:7px 8px}
+  .portrait>span{left:24px;bottom:20px}
+}
+
+@media(max-width:360px){
+  .nameplate{font-size:9px;letter-spacing:1px}
+  .nav nav a{font-size:8px}
+  .profile-code h3{font-size:40px}
+}
